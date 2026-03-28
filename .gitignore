@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+.venv-win/
+.env
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# Local HF dataset clone (LFS pointers); load via Hugging Face or real CSV
+imdb-genres/
